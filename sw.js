@@ -1,7 +1,7 @@
 // Only cache this demo's own assets. Never handle unrelated GitHub Pages traffic.
 const scope = self.registration.scope
 const prefix = 'ritsu-demo-' + new URL(scope).pathname + '-'
-const name = prefix + '4f571cc38b71dd'
+const name = prefix + 'ac88164a3c4b30'
 const entry = new URL('index.html', scope).href
 const core = ['index.html', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'].map(
   (f) => new URL(f, scope).href
